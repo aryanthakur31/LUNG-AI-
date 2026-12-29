@@ -1,0 +1,1 @@
+Copy the supplied file 'Lung Cancer dataset.csv' into this folder. The CSV is intentionally excluded from Git by .gitignore unless you deliberately review permissions and change that policy.

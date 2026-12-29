@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local dataset and trained artefacts (do not publish without permission)
+dataset/*.csv
+model/*.joblib
+
+# Generated reports
+reports/*.csv
+reports/*.json
+reports/*.png
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
