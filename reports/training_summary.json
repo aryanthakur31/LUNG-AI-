@@ -1,0 +1,9 @@
+{
+    "dataset_records": 890000,
+    "training_records": 712000,
+    "testing_records": 178000,
+    "best_model": "Logistic Regression",
+    "best_f1_score": 0.30889399309411175,
+    "target": "survived",
+    "dataset_type": "Synthetic"
+}
